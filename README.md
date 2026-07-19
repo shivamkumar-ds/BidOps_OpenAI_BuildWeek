@@ -45,7 +45,7 @@ on.
 ## Live Demo & Links
 
 - **Live prototype:** — https://bid-ops-open-ai-build-week.vercel.app/
-- **Backend API (Swagger UI):** _TODO — paste your deployed backend URL + `/docs` here (e.g. Render/Railway)_
+- **Backend API (Swagger UI):** - https://bidops-openai-buildweek.onrender.com/docs
 - **Demo video:** _TODO — paste the public YouTube link here_
 - **Architecture overview:** see `ARCHITECTURE.md`
 
