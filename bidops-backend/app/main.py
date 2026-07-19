@@ -26,7 +26,7 @@ app = FastAPI(
 # any real deployment.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["https://bid-ops-open-ai-build-week.vercel.app"],
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
