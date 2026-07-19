@@ -44,7 +44,7 @@ on.
 
 ## Live Demo & Links
 
-- **Live prototype:** _TODO — paste your deployed frontend URL here (e.g. Vercel/Netlify)_
+- **Live prototype:** — [paste your deployed frontend URL here (e.g. Vercel/Netlify)_](https://bid-ops-open-ai-build-week.vercel.app/)
 - **Backend API (Swagger UI):** _TODO — paste your deployed backend URL + `/docs` here (e.g. Render/Railway)_
 - **Demo video:** _TODO — paste the public YouTube link here_
 - **Architecture overview:** see `ARCHITECTURE.md`
