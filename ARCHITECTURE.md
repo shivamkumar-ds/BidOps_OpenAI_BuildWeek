@@ -31,34 +31,34 @@ The same bet, extended into a system that can actually hold a real
 company's evidence over time, not just one tender in isolation:
 
 ```
-┌──────────────────────────────────────────────────────────────┐
+┌───────────────────────────────────────────────────────────────┐
 │ React + TypeScript + Vite frontend                            │
-│ Auth · Dashboard · Documents · Capabilities · Tender Workspace │
-│ · Decision Engine result · Reports                             │
-└───────────────────────────┬──────────────────────────────────┘
+│ Auth · Dashboard · Documents · Capabilities · Tender Workspace│
+│ · Decision Engine result · Reports                            │
+└───────────────────────────┬───────────────────────────────────┘
                             │ REST /api/v1 (bearer JWT)
-┌───────────────────────────▼──────────────────────────────────┐
-│ FastAPI                                                       │
+┌───────────────────────────▼────────────────────────────────────┐
+│ FastAPI                                                        │
 │ API routes · company-scoped auth · role checks · error handling│
-└───────┬─────────────────────────────┬────────────────────────┘
-        │                             │
-┌───────▼────────────┐      ┌─────────▼───────────────────────┐
-│ PostgreSQL          │      │ Mission Orchestrator             │
-│ + Alembic migrations │      │ created→running→awaiting_approval│
-│ Company/User/Document│      │ →completed→archived              │
-│ Capability entities  │      └─────────┬─────────────────────┘
-│ Tender/Requirement    │                │
+└───────┬──────────────────────────────────┬─────────────────────┘
+        │                                  │
+┌───────▼─────────────────┐      ┌─────────▼────────────────────────┐
+│ PostgreSQL              │      │ Mission Orchestrator             │
+│ + Alembic migrations    │      │ created→running→awaiting_approval│
+│ Company/User/Document   │      │ →completed→archived              │
+│ Capability entities     │      └───────┬──────────────────────────┘
+│ Tender/Requirement      │              │
 │ Mission/ComplianceMatrix│    ┌─────────▼─────────────────────┐
-│ Recommendation/AuditLog│     │ Three Agents                  │
-└──────────────────────┘      │ 1. Capability Builder          │
-                               │ 2. Tender Analyzer              │
-                               │ 3. Decision Intelligence         │
+│ Recommendation/AuditLog │    │ Three Agents                  │
+└─────────────────────────┘    │ 1. Capability Builder         │
+                               │ 2. Tender Analyzer            │
+                               │ 3. Decision Intelligence      │
                                └─────────┬─────────────────────┘
                                          │
-                               ┌─────────▼─────────────────────┐
+                               ┌─────────▼──────────────────────┐
                                │ OpenAI GPT-5.6 (llm_client.py) │
-                               │ provider-agnostic exceptions,   │
-                               │ bounded retry/backoff           │
+                               │ provider-agnostic exceptions,  │
+                               │ bounded retry/backoff          │
                                └────────────────────────────────┘
 ```
 
