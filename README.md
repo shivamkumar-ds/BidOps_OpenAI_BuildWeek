@@ -47,7 +47,7 @@ on.
 - **Live prototype:** — https://bid-ops-open-ai-build-week.vercel.app/
 - **Backend API (Swagger UI):** - https://bidops-openai-buildweek.onrender.com/docs
 - **Demo video:** _TODO — paste the public YouTube link here_
-- **Architecture overview:** see `ARCHITECTURE.md`
+- **Architecture overview:** [View Architecture Documentation](ARCHITECTURE.md)
 
 ## Built with Codex + GPT-5.6
 
