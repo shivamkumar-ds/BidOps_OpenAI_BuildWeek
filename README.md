@@ -48,14 +48,16 @@ on.
 - **Backend API (Swagger UI):** - https://bidops-openai-buildweek.onrender.com/docs
 - **Demo video:** _TODO — paste the public YouTube link here_
 - **BidOps AI Evaluation Kit (Google Drive):**
-  https://drive.google.com/drive/folders/XXXXXXXX
+  https://drive.google.com/drive/folders/19hnyDYuyetZAxQ-4r22MrVouORpqKpR8?usp=sharing
   Includes:
-  - Test Credentials
-  - GO Tender Scenario
-  - NO-GO Tender Scenario
-  - Company Capability Profiles
-  - Quick Start Guide
-  - Expected Outputs
+  - START_HERE.pdf
+  - Tender_A.pdf
+  - Tender_B.pdf
+  - Company Capability Documents
+    - GST Certificate
+    - ISO Certificate
+    - Project Completion Certificate
+    - Employee Resume
 - **Architecture overview:** [View Architecture Documentation](ARCHITECTURE.md)
 
 ## Built with Codex + GPT-5.6
