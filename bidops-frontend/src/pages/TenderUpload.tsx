@@ -26,12 +26,12 @@ export default function TenderUpload() {
         organization: organization || undefined,
         closing_date: closingDate || undefined,
       });
-      if (!res.id) {
-        notify("error", "Tender uploaded, but the response didn't include an id. Check the /api/v1/tenders/upload response shape.");
+      if (!res.tender_id) {
+        notify("error", "Tender uploaded, but the response didn't include a tender_id. Check the /api/v1/tenders/upload response shape.");
         return;
       }
       notify("success", "Tender uploaded. Extract requirements to continue.");
-      setUploadedTenderId(res.id);
+      setUploadedTenderId(res.tender_id);
     } catch (err) {
       notify("error", extractErrorMessage(err));
     } finally {
