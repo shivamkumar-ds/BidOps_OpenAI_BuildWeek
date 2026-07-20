@@ -167,7 +167,7 @@ export interface TenderWithRequirements {
 // (additionalProperties: true) rather than a named schema -- treat it
 // defensively, but it should carry at least id + mission_id like TenderRead.
 export interface TenderUploadResponse {
-  id: string;
+  tender_id: string;
   mission_id: string;
   tender_name?: string | null;
   organization?: string | null;
