@@ -93,3 +93,9 @@ export const listMissions = () => apiClient.get<MissionRead[]>("/api/v1/missions
 
 export const getMission = (missionId: string) =>
   apiClient.get<MissionRead>(`/api/v1/missions/${missionId}`).then((r) => r.data);
+
+// Mission Orchestrator -- runs Tender Analysis (if not already done) and then
+// Decision Intelligence evaluation, in one call, deciding what's needed from
+// the mission/tender's own authoritative status. One action instead of two.
+export const executeMission = (missionId: string) =>
+  apiClient.post<MissionRead>(`/api/v1/missions/${missionId}/execute`).then((r) => r.data);
