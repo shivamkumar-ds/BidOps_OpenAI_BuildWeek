@@ -188,10 +188,10 @@ All ten Phase 1 milestones (M0–M10) are complete. The LLM provider layer
 failures, and a provider-agnostic exception surface (`app/agents/llm_exceptions.py`) — no
 prompt, schema, or business-logic changes. Set `LLM_PROVIDER=openai` with a real
 `OPENAI_API_KEY` to use it; `mock` remains the default for local development without
-credentials. See `99_DECISIONS_LOG.md` ([View Architecture Documentation](99_DECISIONS_LOG.md)) for the history of earlier provider experiments
+credentials. See `99_DECISIONS_LOG.md` [View Architecture Documentation](99_DECISIONS_LOG.md) for the history of earlier provider experiments
 (Qwen/DashScope, Gemini, Vertex AI) that predated settling on OpenAI as the sole
 production provider.
 
-See `99_DECISIONS_LOG.md` ([View Architecture Documentation](99_DECISIONS_LOG.md)) for the complete, chronological record of every engineering
+See `99_DECISIONS_LOG.md` [View Architecture Documentation](99_DECISIONS_LOG.md) for the complete, chronological record of every engineering
 decision, bug found and fixed, and the reasoning behind each — this is the single source
 of truth for *why* the system is built the way it is, not just what it does.
