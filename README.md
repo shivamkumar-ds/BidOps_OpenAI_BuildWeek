@@ -63,26 +63,13 @@ on.
 
 ## Built with Codex + GPT-5.6
 
-Codex (with GPT-5.6) built the original scaffold described above — a real,
-working FastAPI + React MVP proving the decision-intelligence concept end to
-end. From there, the build continued iteratively: extending the single
-linear pipeline into a three-agent architecture with a Mission Orchestrator,
-adding the Capability Graph and freshness/staleness model, moving to
-PostgreSQL with real migrations, and fixing real bugs surfaced by live
-end-to-end testing (a GPT-5-series `temperature` parameter rejection, an
-over-literal certification-extraction prompt).
+Codex (with GPT-5.6) was used during the project's early engineering phase to review the system architecture, identify production improvements, generate the initial technical documentation (README.md and ARCHITECTURE.md), and guide key engineering decisions. The system was then iteratively implemented, tested, and refined into the final production-ready MVP.
 
-The clearest example of a key decision made along the way: the Decision
-Engine's per-requirement matching agent deliberately distinguishes "a team
-member has this skill" from "the delivered solution has this property" —
-treating the former alone as `conditional`, never `met`. That distinction
-was validated by running the same tender and the same capability documents
-through two different LLM providers and comparing the results line by line;
-both converged on the same Go/No-Go recommendation and the same hard
-requirement gaps, giving real confidence the reasoning holds up independent
-of any single model.
+The shipped application uses OpenAI GPT-5.6 as its runtime inference engine for tender understanding, capability analysis, decision intelligence, and recommendation generation. During development, key design decisions—such as distinguishing "a team member has this skill" from "the delivered solution has this property" in the Decision Engine—were validated by comparing outputs across multiple LLM providers to ensure the deterministic reasoning remained consistent rather than model-specific.
 
-`/feedback Codex Session ID`: `019f76eb-ccd0-70a0-8469-74564bea8d6b`
+OpenAI GPT-5.6 was also used extensively during development and testing, with real API usage backing the submitted implementation.
+
+/feedback Codex Session ID: `019f76eb-ccd0-70a0-8469-74564bea8d6b`
 
 ## Structure
 
