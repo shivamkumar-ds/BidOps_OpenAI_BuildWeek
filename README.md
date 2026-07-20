@@ -47,6 +47,15 @@ on.
 - **Live prototype:** — https://bid-ops-open-ai-build-week.vercel.app/
 - **Backend API (Swagger UI):** - https://bidops-openai-buildweek.onrender.com/docs
 - **Demo video:** _TODO — paste the public YouTube link here_
+- - **BidOps AI Evaluation Kit (Google Drive):**
+  https://drive.google.com/drive/folders/XXXXXXXX
+  Includes:
+  - Test Credentials
+  - GO Tender Scenario
+  - NO-GO Tender Scenario
+  - Company Capability Profiles
+  - Quick Start Guide
+  - Expected Outputs
 - **Architecture overview:** [View Architecture Documentation](ARCHITECTURE.md)
 
 ## Built with Codex + GPT-5.6
