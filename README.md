@@ -49,6 +49,7 @@ on.
 - **Demo video:** _TODO — paste the public YouTube link here_
 - **BidOps AI Evaluation Kit (Google Drive):**
   https://drive.google.com/drive/folders/19hnyDYuyetZAxQ-4r22MrVouORpqKpR8?usp=sharing
+  
   Includes:
   - START_HERE.pdf
   - Tender_A.pdf
