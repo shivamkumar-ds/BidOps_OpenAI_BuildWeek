@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { uploadTender, runAnalysis } from "../api/endpoints";
+import { uploadTender } from "../api/endpoints";
 import { extractErrorMessage } from "../api/client";
 import { useToast } from "../context/ToastContext";
 import { Button, Card, CardBody, CardHeader, Dropzone, Input } from "../components/kit";
@@ -11,8 +11,6 @@ export default function TenderUpload() {
   const [organization, setOrganization] = useState("");
   const [closingDate, setClosingDate] = useState("");
   const [loading, setLoading] = useState(false);
-  const [uploadedTenderId, setUploadedTenderId] = useState<string | null>(null);
-  const [extracting, setExtracting] = useState(false);
   const { notify } = useToast();
   const navigate = useNavigate();
 
@@ -30,26 +28,12 @@ export default function TenderUpload() {
         notify("error", "Tender uploaded, but the response didn't include a tender_id. Check the /api/v1/tenders/upload response shape.");
         return;
       }
-      notify("success", "Tender uploaded. Extract requirements to continue.");
-      setUploadedTenderId(res.tender_id);
+      notify("success", "Tender uploaded. Go to Tender Workspace to run full analysis.");
+      navigate("/missions");
     } catch (err) {
       notify("error", extractErrorMessage(err));
     } finally {
       setLoading(false);
-    }
-  };
-
-  const handleExtract = async () => {
-    if (!uploadedTenderId) return;
-    setExtracting(true);
-    try {
-      const result = await runAnalysis(uploadedTenderId);
-      notify("success", `✓ Requirements extracted successfully. ${result.requirements.length} requirements extracted.`);
-      navigate(`/tenders/${uploadedTenderId}`);
-    } catch (err) {
-      notify("error", extractErrorMessage(err));
-    } finally {
-      setExtracting(false);
     }
   };
 
@@ -77,22 +61,6 @@ export default function TenderUpload() {
               <Button type="submit" loading={loading} disabled={!file} className="w-full" size="lg">
                 Upload Tender
               </Button>
-              <div>
-                <Button
-                  type="button"
-                  variant="primary"
-                  loading={extracting}
-                  disabled={!uploadedTenderId || extracting}
-                  onClick={handleExtract}
-                  className="w-full"
-                  size="lg"
-                >
-                  {extracting ? "Extracting Requirements..." : "Extract Requirements"}
-                </Button>
-                {!uploadedTenderId && (
-                  <p className="text-xs text-muted-foreground mt-1">Upload a tender first.</p>
-                )}
-              </div>
             </div>
             <div>
               <Dropzone file={file} onFileSelected={setFile} hint="Tender PDF, up to 50MB" className="h-full min-h-[280px]" />
