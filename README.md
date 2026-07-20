@@ -46,7 +46,7 @@ on.
 
 - **Live prototype:** — https://bid-ops-open-ai-build-week.vercel.app/
 - **Backend API (Swagger UI):** - https://bidops-openai-buildweek.onrender.com/docs
-- **Demo video:** _TODO — paste the public YouTube link here_
+- **Demo video:** — https://youtu.be/CmyQoSL-_Ec
 - **BidOps AI Evaluation Kit (Google Drive):**
   https://drive.google.com/drive/folders/19hnyDYuyetZAxQ-4r22MrVouORpqKpR8?usp=sharing
   
